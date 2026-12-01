@@ -13,7 +13,7 @@ campfire and a shelter before dark, and survive the wolves that hunt after
 nightfall. Survive to dawn to score another day — how many nights can you last?
 
 - **Bounty:** https://make.fun/bounty/best-survival-game-20261130-2200
-- **Live demo:** https://imnotripper.github.io/rimba-survive-the-night/ (GitHub Pages — goes live once the repo is published)
+- **Live demo:** https://imnotripper.github.io/rimba-survive-the-night/game/ (GitHub Pages — play in the browser, no install)
 - **Play locally:** `node serve.ts`, then open http://localhost:8080
 
 ## How to play
